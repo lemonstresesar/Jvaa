@@ -1,0 +1,112 @@
+import type { Competency } from '../types/curriculum';
+
+export const competencies: Competency[] = [
+  // COMPARAISON
+  {
+    id: 'comp-nombres',
+    category: 'comparaison',
+    title: 'Comparer des entiers et construire des conditions',
+    description: 'Utiliser ==, !=, <, <=, >, >=, if/else if/else, switch et l’opérateur ternaire.',
+    levelNumber: 3,
+    requiredLessonIds: ['3.1', '3.2', '3.4'],
+  },
+  {
+    id: 'comp-logique',
+    category: 'comparaison',
+    title: 'Combiner plusieurs critères avec &&, || et !',
+    description: 'Valider des intervalles (ex. note entre 0 et 20) et des règles composées.',
+    levelNumber: 3,
+    requiredLessonIds: ['3.3'],
+    requiredProjectIds: ['mp-3.2'],
+  },
+  {
+    id: 'comp-chaines',
+    category: 'comparaison',
+    title: 'Comparer des chaînes de texte sans tomber dans le piège de ==',
+    description: 'Employer equals, equalsIgnoreCase et compareTo sur les String.',
+    levelNumber: 3,
+    requiredLessonIds: ['3.5'],
+  },
+  {
+    id: 'comp-decimaux',
+    category: 'comparaison',
+    title: 'Comparer deux nombres décimaux avec une tolérance',
+    description: 'Utiliser Math.abs(a - b) < epsilon sur des prix ou moyennes en double.',
+    levelNumber: 3,
+    requiredLessonIds: ['3.6'],
+    requiredProjectIds: ['mp-3.3'],
+  },
+  {
+    id: 'comp-extremes',
+    category: 'comparaison',
+    title: 'Déterminer le maximum ou le meilleur rapport',
+    description: 'Trouver le plus grand de plusieurs nombres et comparer deux offres.',
+    levelNumber: 3,
+    requiredProjectIds: ['mp-3.1', 'mp-3.3'],
+  },
+
+  // CONVERSION
+  {
+    id: 'comp-cast-parse',
+    category: 'conversion',
+    title: 'Convertir entre int, double et String',
+    description: 'Éviter la division entière, appliquer le cast, parseInt, parseDouble et valueOf.',
+    levelNumber: 2,
+    requiredLessonIds: ['2.2', '2.4'],
+  },
+  {
+    id: 'comp-unites-devises',
+    category: 'conversion',
+    title: 'Écrire des convertisseurs d’unités et de devises formatés',
+    description: 'Convertir FCFA ↔ EUR et °C ↔ °F avec Scanner et printf (%.2f).',
+    levelNumber: 2,
+    requiredLessonIds: ['2.3', '2.5'],
+    requiredProjectIds: ['mp-2.1', 'mp-2.2'],
+  },
+  {
+    id: 'comp-bases',
+    category: 'conversion',
+    title: 'Convertir entre bases numériques (2, 10 et 16)',
+    description: 'Passer du décimal au binaire ou à l’hexadécimal et inversement (Niveau 6).',
+    levelNumber: 6,
+    requiredLessonIds: ['6.5'],
+    requiredProjectIds: ['mp-6.1'],
+  },
+
+  // CLASSEMENT
+  {
+    id: 'comp-serie-minmax',
+    category: 'classement',
+    title: 'Extraire min, max et moyenne d’une série complète',
+    description: 'Parcourir une suite de valeurs avec boucles et tableaux (Niveaux 4 et 5).',
+    levelNumber: 5,
+    requiredLessonIds: ['5.2'],
+    requiredProjectIds: ['mp-5.1'],
+  },
+  {
+    id: 'comp-tris',
+    category: 'classement',
+    title: 'Écrire et choisir un algorithme de tri',
+    description: 'Trier une liste par bulles, sélection, insertion ou Arrays.sort (Niveau 7).',
+    levelNumber: 7,
+    requiredLessonIds: ['7.1', '7.2', '7.3', '7.4'],
+  },
+  {
+    id: 'comp-rang-exaequo',
+    category: 'classement',
+    title: 'Calculer un classement avec rang, ex æquo et Top N',
+    description: 'Attribuer les rangs exacts en présence d’égalités et extraire le podium (Niveau 7).',
+    levelNumber: 7,
+    requiredLessonIds: ['7.5', '7.6'],
+    requiredProjectIds: ['mp-7.2'],
+  },
+  {
+    id: 'comp-multicriteres',
+    category: 'classement',
+    title: 'Trier des objets selon plusieurs critères (Comparable / Comparator)',
+    description: 'Classer une classe d’élèves ou un catalogue de produits (Niveau 8).',
+    levelNumber: 8,
+    requiredLessonIds: ['8.4'],
+    requiredProjectIds: ['mp-8.1', 'mp-8.3'],
+  },
+];
